@@ -1,0 +1,71 @@
+
+@import "tailwindcss";
+
+/* Enable class-based dark mode */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ------------------------------
+   GLOBAL DESIGN FOUNDATION
+------------------------------ */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* ------------------------------
+   SECTION NAVIGATION
+------------------------------ */
+
+section {
+  scroll-margin-top: 96px;
+}
+
+/* ------------------------------
+   TEXT SELECTION
+------------------------------ */
+
+::selection {
+  background-color: #A9BDB0;
+  color: #202824;
+}
+
+/* ------------------------------
+   KEYBOARD ACCESSIBILITY
+------------------------------ */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #77968A;
+  outline-offset: 4px;
+}
+
+/* ------------------------------
+   REDUCED MOTION
+------------------------------ */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
