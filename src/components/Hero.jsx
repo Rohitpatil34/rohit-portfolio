@@ -130,24 +130,24 @@ function Hero() {
               View Projects ↗
             </a>
 
-            <a
-              href="/Rohit_Patil_Resume.pdf"
-              download
-              className="
-                px-6 py-3
-                border border-[#A9BDB0]
-                dark:border-[#587765]
-                text-[#242423]
-                dark:text-[#F3F0E8]
-                rounded-md
-                text-sm font-medium
-                hover:bg-[#E5EBE5]
-                dark:hover:bg-[#303D36]
-                transition-colors duration-300
-              "
-            >
-              Download Resume ↓
-            </a>
+                      <a
+                          href="/Rohit_Patil_Resume.pdf"
+                          download="Rohit_Patil_Resume.pdf"
+                          className="
+    px-6 py-3
+    border border-[#A9BDB0]
+    dark:border-[#587765]
+    text-[#242423]
+    dark:text-[#F3F0E8]
+    rounded-md
+    text-sm font-medium
+    hover:bg-[#E5EBE5]
+    dark:hover:bg-[#303D36]
+    transition-colors duration-300
+  "
+                      >
+                          Download Resume ↓
+                      </a>
 
           </div>
 
